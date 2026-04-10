@@ -1,0 +1,4 @@
+interface:
+  display_name: "季度目标计划"
+  short_description: "根据部门计划自动预览确认并生成季度目标计划表 Excel"
+  default_prompt: "Use $quarterly-goal-plan to preview and generate a quarterly goal plan workbook from a department Excel file."
